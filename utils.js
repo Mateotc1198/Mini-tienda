@@ -1,4 +1,3 @@
-function formatearPrecio(precio) {
-  return "$" + precio.toLocaleString('es-CO', {
-  });
-}   
+function formatPrice(value) {
+  return "$" + value.toLocaleString("es-CO");
+}
